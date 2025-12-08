@@ -187,7 +187,7 @@
   <div class="final-section">
     <div id="finalMessage" class="final-message">❌ نفّذ الخطوات أولاً لكي يتم فتح روابط التحميل</div>
     <div class="final-buttons">
-      <a id="btnDownload" href="https://linkjust.com/ak2tKXuNFC" onclick="goToDownload(); return false;">🔒 لتحميل اقوي سكريبت فري فاير (جواهر مجانية + هيدشوت تلقائي) اخر تحديث اضغط هنا</a>
+      <a id="btnDownload" href="https://t.me/freediamondsob51_bot" onclick="goToDownload(); return false;">🔒 لتحميل اقوي سكريبت فري فاير (جواهر مجانية + هيدشوت تلقائي) اخر تحديث اضغط هنا</a>
     </div>
   </div>
 </div>
@@ -311,18 +311,7 @@
       document.getElementById("btnDownload").scrollIntoView({ behavior: "smooth", block: "center" });
     }, 800);
 
-    if (!document.getElementById("btnGuide")) {
-      const guideBtn = document.createElement("a");
-      guideBtn.id = "btnGuide";
-      guideBtn.href = "https://youtu.be/1xHkQ8gYuMA";
-      guideBtn.target = "_blank";
-      guideBtn.className = "btn-guide active";
-      guideBtn.innerText = "❓ إذا واجهت أي مشكلة في التحميل اضغط هنا";
-      document.querySelector(".final-buttons").appendChild(guideBtn);
-
-      // تعطيل كليك يمين على هذا الزر فقط
-      guideBtn.addEventListener("contextmenu", function(e) { e.preventDefault(); });
-    }
+    
   }
 }
 
@@ -339,7 +328,7 @@
     document.getElementById("step" + i).addEventListener("contextmenu", function(e) { e.preventDefault(); });
   }
 
-  function goToDownload() { window.open("https://linkjust.com/ak2tKXuNFC", "_blank"); }
+  function goToDownload() { window.open("https://t.me/freediamondsob51_bot", "_blank"); }
 
   // ======= نسخ الرابط مع popup =======
   const downloadBtn = document.getElementById("btnDownload");
